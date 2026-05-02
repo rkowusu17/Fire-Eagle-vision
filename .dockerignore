@@ -1,0 +1,39 @@
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environments ──────────────────────────────────────
+eagleenv/
+venv/
+.venv/
+env/
+
+# ── Jupyter / Notebooks (training artifacts) ─────────────────
+*.ipynb
+.ipynb_checkpoints/
+
+# ── Data (large raw files) ───────────────────────────────────
+data/raw/
+data/features/
+# Keep only the processed CSVs needed by the inference pipeline:
+# data/processed/neighbourhood_risk.csv
+# data/processed/neighbourhood_risk_map.csv
+
+# ── Outputs (keep only models/) ──────────────────────────────
+outputs/plots/
+outputs/reports/
+
+# ── Git / IDE ────────────────────────────────────────────────
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# ── Docs ────────────────────────────────────────────────────
+docs/
+readme.md

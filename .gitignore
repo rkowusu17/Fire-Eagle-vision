@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+eagleenv/
+venv/
+
+# Model artifacts
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Logs
+*.log
+
+# Env secrets
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db 
+data/ 
+outputs/
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/

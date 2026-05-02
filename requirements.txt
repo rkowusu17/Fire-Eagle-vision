@@ -1,0 +1,48 @@
+# ===== Eagle Vision - Fire Risk Prediction =====
+# Core
+numpy
+pandas
+scikit-learn
+
+# Boosting models (Fold A + Fold B)
+xgboost
+lightgbm
+
+# Neural network (Fold B HDBMS candidate)
+torch
+
+# Geospatial (Fold B: Service Proximity, distance calcs)
+geopandas
+geopy
+
+# Interpretability (Fold B: SHAP analysis)
+shap
+
+# Imbalanced data handling
+imbalanced-learn
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Statistical modelling
+scipy
+statsmodels
+
+# Serialization
+joblib
+
+# Environment
+python-dotenv
+
+# Data format
+pyarrow 
+
+#Api 
+fastapi
+uvicorn[standard]
+gunicorn
+
+# Testing
+pytest
