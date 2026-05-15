@@ -1,1 +1,1 @@
-# Eagle Vision API Package
+# Rapid Response API Package

@@ -1,12 +1,12 @@
 """
-Eagle Vision — Health & Model Info Endpoints
+Rapid Response — Health & Model Info Endpoints
 """
 import platform
 import logging
 from fastapi import APIRouter, Request
 from api.schemas import HealthResponse
 
-logger = logging.getLogger("eagle_vision.routers.health")
+logger = logging.getLogger("rapid_response.routers.health")
 router = APIRouter(tags=["Health"])
 
 API_VERSION = "1.0.0"
@@ -37,7 +37,7 @@ async def health_check(request: Request) -> HealthResponse:
 )
 async def root():
     return {
-        "service":  "Eagle Vision Fire Risk Prediction API",
+        "service":  "Rapid Response Fire Risk Prediction API",
         "version":  API_VERSION,
         "docs":     "/docs",
         "redoc":    "/redoc",

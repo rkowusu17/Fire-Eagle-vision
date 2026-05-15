@@ -14,9 +14,9 @@ from src.convergence.risk_fusion import fuse_risk, get_risk_status
 
 import json
 
-class EagleVisionEngine:
+class RapidResponseEngine:
     """
-    Master Inference Engine for Eagle Vision.
+    Master Inference Engine for Rapid Response.
     Fuses Fold A (IoT) and Fold B (Historical) models.
     """
     def __init__(self, models_dir="outputs/models"):
@@ -91,7 +91,7 @@ class EagleVisionEngine:
 
 if __name__ == "__main__":
     # DEMONSTRATION
-    engine = EagleVisionEngine()
+    engine = RapidResponseEngine()
     
     # Mock Data: Normal Conditions in Downtown
     print("\n--- Testing Normal Scenario ---")

@@ -1,5 +1,5 @@
 """
-Eagle Vision — FastAPI Routers
+Rapid Response — FastAPI Routers
 
 Three prediction surfaces:
   POST /api/v1/predict/iot           → Fold A only  (IoT sensor alarm)
@@ -26,7 +26,7 @@ if PROJECT_ROOT not in sys.path:
 
 from src.convergence.risk_fusion import fuse_risk, get_risk_status
 
-logger = logging.getLogger("eagle_vision.routers.predict")
+logger = logging.getLogger("rapid_response.routers.predict")
 
 router = APIRouter(prefix="/api/v1/predict", tags=["Predictions"])
 

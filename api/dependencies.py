@@ -1,5 +1,5 @@
 """
-Eagle Vision — Model Singleton / Dependency Injection
+Rapid Response — Model Singleton / Dependency Injection
 
 Uses FastAPI's lifespan to load all models ONCE at startup
 and share them across all requests via app.state.
@@ -13,7 +13,7 @@ import joblib
 from contextlib import asynccontextmanager
 from fastapi import FastAPI, Request
 
-logger = logging.getLogger("eagle_vision.dependencies")
+logger = logging.getLogger("rapid_response.dependencies")
 
 # ── Resolve project root so imports work regardless of CWD ──────────────────
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -30,7 +30,7 @@ def load_all_models() -> dict:
     Called once at startup — NOT per request.
     Returns a dict that is stored in app.state.
     """
-    logger.info("═══ Eagle Vision — Loading model artifacts ═══")
+    logger.info("═══ Rapid Response — Loading model artifacts ═══")
 
     # ── Fold A: IoT / XGBoost ───────────────────────────────────────────────
     iot_model_path = os.path.join(MODELS_DIR, "PRODUCTION_iot_fire_model.pkl")
@@ -86,7 +86,7 @@ async def lifespan(app: FastAPI):
     FastAPI lifespan context manager.
     Everything before 'yield' runs at startup; everything after at shutdown.
     """
-    logger.info("Starting Eagle Vision API…")
+    logger.info("Starting Rapid Response API…")
     try:
         app.state.models = load_all_models()
         app.state.models_loaded = True
@@ -97,7 +97,7 @@ async def lifespan(app: FastAPI):
 
     yield  # ← API is live here
 
-    logger.info("Eagle Vision API shutting down. Releasing resources.")
+    logger.info("Rapid Response API shutting down. Releasing resources.")
     app.state.models = {}
 
 

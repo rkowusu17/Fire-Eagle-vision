@@ -1,4 +1,4 @@
-# 🚀 Eagle Vision: Running the Two-Fold Architecture
+# 🚀 Rapid Response: Running the Two-Fold Architecture
 
 The project has been successfully restructured into the **Two-Fold Parallel Pipeline** outlined in the master plan. The existing `Model` folder and Jupyter Notebook have been updated to reflect exactly this plan.
 
@@ -13,12 +13,12 @@ The project has been successfully restructured into the **Two-Fold Parallel Pipe
 
 ## 2. Setting Up the Environment
 
-The `requirements.txt` has been updated with the missing geospatial and machine learning libraries (`geopandas`, `shap`, `imbalanced-learn`, `numba`, etc.). They have already been installed into the environment `eagleenv`!
+The `requirements.txt` has been updated with the missing geospatial and machine learning libraries (`geopandas`, `shap`, `imbalanced-learn`, `numba`, etc.). They have already been installed into the environment `rapid_env`!
 
 To activate the environment in the future:
 ```powershell
 # Windows
-.\eagleenv\Scripts\activate
+.\rapid_env\Scripts\activate
 ```
 
 ---

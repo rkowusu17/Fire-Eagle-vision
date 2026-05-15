@@ -1,4 +1,4 @@
-# ===== Eagle Vision - Fire Risk Prediction =====
+# ===== Rapid Response - Fire Risk Prediction =====
 # Core
 numpy
 pandas

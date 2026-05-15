@@ -1,4 +1,4 @@
-# 🦅 Eagle Vision — FastAPI Deployment Architecture
+# 🦅 Rapid Response — FastAPI Deployment Architecture
 
 > **Model:** Random Forest Regressor (Fold B, R²=0.74) + XGBoost Classifier (Fold A, F1≈1.0)  
 > **Stack:** FastAPI · Uvicorn · Gunicorn · Docker · Render (free tier) or Railway
@@ -53,7 +53,7 @@ graph TD
         ESP["ESP8266 / IoT Sensor\nMQ-2, DHT11, PMS5003"]
     end
 
-    subgraph API ["Eagle Vision API — Docker Container"]
+    subgraph API ["Rapid Response API — Docker Container"]
         direction TB
         NGINX["Nginx\nReverse Proxy\nrate limiting + TLS"]
         GUN["Gunicorn\nProcess Manager"]
@@ -176,7 +176,7 @@ Client  →  POST /api/v1/predict/convergence
 ## 5. New File Structure
 
 ```
-Eagle Vision/
+Rapid Response/
 ├── api/
 │   ├── __init__.py
 │   ├── main.py              ← FastAPI app, middleware, routers
@@ -204,7 +204,7 @@ Eagle Vision/
 
 ```powershell
 # Activate your environment
-.\eagleenv\Scripts\activate
+.\rapid_env\Scripts\activate
 
 # Install API dependencies
 python -m pip install fastapi "uvicorn[standard]"  httpx
@@ -223,10 +223,10 @@ pytest api/tests/ -v
 
 ```powershell
 # Build the production image
-docker build -t eagle-vision-api .
+docker build -t rapid-response-api .
 
 # Run standalone
-docker run -p 8000:8000 eagle-vision-api
+docker run -p 8000:8000 rapid-response-api
 
 # Or via Docker Compose (API + Nginx)
 docker compose --profile production up --build
@@ -247,7 +247,7 @@ curl http://localhost:8000/health
    - **Dockerfile path:** `./Dockerfile`
    - **Instance type:** Starter ($7/mo) — free tier has cold starts
 4. Add environment variables from `.env.example`
-5. Click **Deploy** → get `https://eagle-vision-api.onrender.com`
+5. Click **Deploy** → get `https://rapid-response-api.onrender.com`
 
 ### Phase 4 — Railway (Alternative — $5 credit/month free)
 

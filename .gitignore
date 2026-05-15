@@ -5,8 +5,9 @@ __pycache__/
 *.pyd
 
 # Virtual env
-eagleenv/
+rapid_env/
 venv/
+eagleenv/
 
 # Model artifacts
 *.pkl

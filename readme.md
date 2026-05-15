@@ -1,4 +1,4 @@
-# 🔥 Eagle Vision: Fire Risk Prediction Architecture
+# 🔥 Rapid Response: Fire Risk Prediction Architecture
 
 ## 1. Evolution of the Architecture (V1 ➡️ V2)
 
@@ -35,7 +35,7 @@ To bridge the gap between edge hardware and cloud-based urban planning, the arch
 
 ## 3. HDBMS (Hybrid Dynamic Best Model Selection)
 
-Instead of relying on a single static algorithm, Eagle Vision utilizes **HDBMS** to dynamically train and promote the absolute best model based on the current data state.
+Instead of relying on a single static algorithm, Rapid Response utilizes **HDBMS** to dynamically train and promote the absolute best model based on the current data state.
 
 *   **Fold A Selection:** Evaluates Logistic Regression, Random Forest, XGBoost, LightGBM, and MLPs. It selects the model with the highest **AUC** and automatically calibrates the decision threshold to strictly enforce the ≥95% Recall rule.
 *   **Fold B Selection:** Evaluates Linear Regression, Ridge, RF Regressor, XGB Regressor, LGBM Regressor, and MLP Regressor using TimeSeriesSplit (10 folds). It promotes the model with the highest custom composite score:
@@ -69,12 +69,12 @@ The project is governed by a strict phase execution timeline:
 
 ## 5. Setup & Execution Guide
 
-To run the Eagle Vision setup and see the final results, follow these steps in order:
+To run the Rapid Response setup and see the final results, follow these steps in order:
 
 ### 5.1 Environment Activation
 Ensure the virtual environment is active to access all dependencies (`papermill`, `xgboost`, `shap`, etc.):
 ```powershell
-.\eagleenv\Scripts\activate
+.\rapid_env\Scripts\activate
 ```
 
 ### 5.2 Data Preparation & Model Training
@@ -107,11 +107,11 @@ The inference engine includes a stub for the **ESP8266 Relay Module**. When a 'H
 
 ## 6. Model Geographic Scope & Known Limitations
 
-> **Critical reading before deploying Eagle Vision in production.**
+> **Critical reading before deploying Rapid Response in production.**
 
 ### 6.1 Training Data Region
 
-Eagle Vision was trained on data from **Edmonton, Alberta, Canada** only:
+Rapid Response was trained on data from **Edmonton, Alberta, Canada** only:
 
 | Fold | Dataset | Geographic Scope |
 |:---|:---|:---|
@@ -163,7 +163,7 @@ For global deployments, **Fold A (IoT) is the dominant signal** — which is sci
 
 ```powershell
 # Activate the virtual environment
-.\eagleenv\Scripts\activate
+.\rapid_env\Scripts\activate
 
 # Install API dependencies (use python -m pip to bypass any broken launcher issues)
 python -m pip install fastapi "uvicorn[standard]" pydantic httpx pytest
@@ -228,8 +228,8 @@ Tests cover: health checks, schema validation, IoT alarm, historical scoring, co
 docker-compose up --build
 
 # Or manually
-docker build -t eagle-vision-api .
-docker run -p 8000:8000 --env-file .env eagle-vision-api
+docker build -t rapid-response-api .
+docker run -p 8000:8000 --env-file .env rapid-response-api
 ```
 
 > See `.env.example` for required environment variables and `deploy/nginx.conf` for the production Nginx reverse proxy configuration.

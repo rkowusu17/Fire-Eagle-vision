@@ -1,5 +1,5 @@
 """
-Eagle Vision — FastAPI Application Entry Point
+Rapid Response — FastAPI Application Entry Point
 
 Run locally:
     uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload
@@ -23,14 +23,14 @@ logging.basicConfig(
     format = "%(asctime)s | %(levelname)-8s | %(name)s — %(message)s",
     datefmt= "%Y-%m-%d %H:%M:%S",
 )
-logger = logging.getLogger("eagle_vision.main")
+logger = logging.getLogger("rapid_response.main")
 
 # ── App Definition ───────────────────────────────────────────────────────────
 app = FastAPI(
-    title       = "Eagle Vision — Fire Risk Prediction API",
+    title       = "Rapid Response — Fire Risk Prediction API",
     description = (
-        "## 🦅 Eagle Vision\n\n"
-        "A dual-model fire risk intelligence API for Zaptek's Eagle Vision System.\n\n"
+        "## 🦅 Rapid Response\n\n"
+        "A dual-model fire risk intelligence API for Zaptek's Rapid Response System.\n\n"
         "### Models\n"
         "- **Fold A (IoT):** XGBoost classifier on real-time MQ-2/DHT11/PMS5003 sensor data\n"
         "- **Fold B (Historical):** Random Forest Regressor on Civil Defense incident history (R²=0.74)\n"
@@ -77,4 +77,4 @@ async def global_exception_handler(request: Request, exc: Exception):
 app.include_router(health_router)
 app.include_router(predict_router)
 
-logger.info("Eagle Vision FastAPI app configured.")
+logger.info("Rapid Response FastAPI app configured.")

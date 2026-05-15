@@ -1,5 +1,5 @@
 # ─────────────────────────────────────────────────────────────────────────────
-# Eagle Vision — Dockerfile
+# Rapid Response — Dockerfile
 #
 # Strategy: Multi-stage build
 #   Stage 1 (builder) — install deps into a venv
@@ -38,7 +38,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 # Non-root user for security
-RUN useradd -m -u 1001 eaglevision
+RUN useradd -m -u 1001 rapidresponse
 WORKDIR /app
 
 # Copy the venv from builder
@@ -56,8 +56,8 @@ COPY data/processed/neighbourhood_risk.csv  ./data/processed/neighbourhood_risk.
 COPY data/processed/neighbourhood_risk_map.csv ./data/processed/neighbourhood_risk_map.csv
 
 # Set ownership
-RUN chown -R eaglevision:eaglevision /app
-USER eaglevision
+RUN chown -R rapidresponse:rapidresponse /app
+USER rapidresponse
 
 # Expose API port
 EXPOSE 8000

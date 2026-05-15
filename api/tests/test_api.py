@@ -1,5 +1,5 @@
 """
-Eagle Vision — API Integration Tests
+Rapid Response — API Integration Tests
 
 Uses FastAPI's TestClient with a session-scoped fixture so that:
   - The lifespan runs ONCE per test session (models load once, not per test)

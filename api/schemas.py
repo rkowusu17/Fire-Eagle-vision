@@ -1,5 +1,5 @@
 """
-Eagle Vision — Pydantic Schemas
+Rapid Response — Pydantic Schemas
 Input validation for all API endpoints.
 Designed to accept fire incident data from any location globally.
 """

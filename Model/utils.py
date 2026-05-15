@@ -1,5 +1,5 @@
 """
-Eagle Vision — Data Loading & Preprocessing Utilities
+Rapid Response — Data Loading & Preprocessing Utilities
 Two-fold architecture: separate pipelines for Fold A (IoT) and Fold B (Historical).
 """
 
