@@ -21,7 +21,7 @@ To bridge the gap between edge hardware and cloud-based urban planning, the arch
 ### 🅰️ Fold A: IoT Real-Time Edge Detection
 *   **Objective:** Immediate binary detection of fire outbreaks based on environmental telemetry.
 *   **Requirements:** Must prioritize **Recall (≥95%)** to ensure no actual fire events are missed, even at the cost of some false alarms.
-*   **Metrics:** TVOC, eCO2, Raw H2, Temperature, Humidity, Pressure, PM1.0, PM2.5.
+*   **Metrics:** TVOC (Total Volatile Organic Compounds), eCO2 (equivalent CO2), Raw H2 (Hydrogen), Temperature, Humidity, Pressure, PM1.0 (Particulate Matter <1.0µm), PM2.5 (Particulate Matter <2.5µm).
 
 ### 🅱️ Fold B: Historical Risk Engine
 *   **Objective:** Macro-level urban planning and resource allocation. Calculates a continuous risk score per neighbourhood.

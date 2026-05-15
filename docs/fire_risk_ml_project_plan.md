@@ -217,9 +217,9 @@ print(df_iot.isnull().sum())
 print(f"Fire Alarm distribution:\n{df_iot['Fire Alarm'].value_counts(normalize=True)}")
 
 # Expected columns:
-# UTC, Temperature[C], Humidity[%], TVOC[ppb], eCO2[ppm],
-# Raw H2, Raw Ethanol, Pressure[hPa], PM1.0, PM2.5,
-# NC0.5, NC1.0, NC2.5, CNT, Fire Alarm
+# UTC (Timestamp), Temperature[C] (Celsius), Humidity[%] (Percent), TVOC[ppb] (Total Volatile Organic Compounds), eCO2[ppm] (equivalent CO2),
+# Raw H2 (Hydrogen), Raw Ethanol (Ethanol), Pressure[hPa] (Hectopascals), PM1.0 (Particulate Matter <1.0µm), PM2.5 (Particulate Matter <2.5µm),
+# NC0.5 (Number Concentration <0.5µm), NC1.0 (Number Concentration <1.0µm), NC2.5 (Number Concentration <2.5µm), CNT (Sample Count), Fire Alarm (Target)
 ```
 
 #### 1.5.2 Feature Selection (Map to MQ-2 + DHT11 Blueprint)
